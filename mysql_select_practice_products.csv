@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,Brand,Price,Stock,City
+1001,Samsung Galaxy A15,Mobile,Samsung,17999,25,Delhi
+1002,Samsung Galaxy S24,Mobile,Samsung,74999,12,Noida
+1003,Apple iPhone 15,Mobile,Apple,69999,18,Delhi
+1004,Apple iPhone 15 Pro,Mobile,Apple,129999,7,Gurugram
+1005,Apple iPhone 14,Mobile,Apple,59999,20,Noida
+1006,Redmi Note 13,Mobile,Xiaomi,15999,30,Ghaziabad
+1007,Redmi 12,Mobile,Xiaomi,9999,40,Delhi
+1008,OnePlus Nord CE 4,Mobile,OnePlus,24999,16,Noida
+1009,OnePlus 12,Mobile,OnePlus,64999,9,Gurugram
+1010,Realme C55,Mobile,Realme,10999,22,Delhi
+1011,HP Pavilion 15,Laptop,HP,58999,10,Noida
+1012,HP Laptop 14,Laptop,HP,42999,14,Delhi
+1013,Dell Inspiron 15,Laptop,Dell,62999,8,Gurugram
+1014,Dell XPS 13,Laptop,Dell,119999,5,Noida
+1015,Lenovo IdeaPad Slim 3,Laptop,Lenovo,47999,17,Delhi
+1016,Lenovo ThinkPad E14,Laptop,Lenovo,72999,6,Ghaziabad
+1017,Asus VivoBook 15,Laptop,Asus,51999,11,Noida
+1018,Acer Aspire 5,Laptop,Acer,44999,13,Delhi
+1019,Apple MacBook Air M2,Laptop,Apple,99999,4,Gurugram
+1020,Apple MacBook Pro M3,Laptop,Apple,199999,3,Noida
+1021,Logitech M170 Mouse,Accessory,Logitech,799,50,Delhi
+1022,Logitech MX Master 3S,Accessory,Logitech,8999,15,Noida
+1023,HP Wireless Mouse,Accessory,HP,1199,35,Ghaziabad
+1024,Dell USB Keyboard,Accessory,Dell,1499,28,Delhi
+1025,Lenovo Keyboard K120,Accessory,Lenovo,999,32,Noida
+1026,Boat Airdopes 141,Audio,Boat,1299,45,Delhi
+1027,Boat Rockerz 450,Audio,Boat,1499,26,Gurugram
+1028,JBL Tune 510BT,Audio,JBL,2999,19,Noida
+1029,JBL Wave Buds,Audio,JBL,3499,21,Delhi
+1030,Sony WH-CH520,Audio,Sony,4499,14,Ghaziabad
+1031,Sony XB100 Speaker,Audio,Sony,3999,12,Noida
+1032,Canon Pixma E477,Printer,Canon,5999,9,Delhi
+1033,HP DeskJet 2331,Printer,HP,4999,16,Noida
+1034,Epson EcoTank L3250,Printer,Epson,14999,7,Gurugram
+1035,Canon Laser Printer LBP,Printer,Canon,18999,5,Ghaziabad
+1036,Samsung 24 Inch Monitor,Monitor,Samsung,11999,18,Delhi
+1037,LG UltraWide 29 Inch,Monitor,LG,24999,8,Noida
+1038,Dell 27 Inch Monitor,Monitor,Dell,21999,10,Gurugram
+1039,Acer 22 Inch Monitor,Monitor,Acer,8999,20,Delhi
+1040,Mi Smart Band 8,Wearable,Xiaomi,2499,27,Noida
+1041,Apple Watch SE,Wearable,Apple,29999,6,Gurugram
+1042,Samsung Galaxy Watch 6,Wearable,Samsung,22999,9,Delhi
+1043,Noise ColorFit Pulse,Wearable,Noise,1999,31,Ghaziabad
+1044,TP-Link WiFi Router,Networking,TP-Link,2499,24,Delhi
+1045,D-Link Router AC1200,Networking,D-Link,3299,15,Noida
+1046,TP-Link USB Adapter,Networking,TP-Link,899,38,Gurugram
+1047,SanDisk 128GB Pen Drive,Storage,SanDisk,999,42,Delhi
+1048,SanDisk 1TB SSD,Storage,SanDisk,6999,13,Noida
+1049,WD 2TB External HDD,Storage,WD,5999,11,Ghaziabad
+1050,Kingston 256GB Memory Card,Storage,Kingston,1499,29,Delhi
